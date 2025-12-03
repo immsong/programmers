@@ -1,0 +1,54 @@
+### CMake Build Artifacts (CMake가 생성하는 파일) ###
+# 일반적으로 CMake 빌드 결과를 저장하는 디렉토리 (자동 생성)
+build/
+out/
+bin/
+Build/
+.cmake/
+
+# CMake 캐시 파일 (플랫폼에 따라 다름)
+Makefile
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+
+# VCPKG (패키지 관리자) 관련 파일 (사용할 경우)
+vcpkg_installed/
+
+### IDE/Editor Specific Files ###
+# Visual Studio Code (VS Code)
+.vscode/
+# Note: VS Code 설정 중 공유하고 싶다면 .vscode/settings.json 같은 파일은 제외할 수 있습니다.
+
+# JetBrains CLion (사용할 경우)
+.idea/
+
+# Visual Studio (Windows에서 사용할 경우)
+*.vcxproj.user
+*.suo
+*.sln.docstates
+
+### Executables, Objects, and Libraries ###
+# 실행 파일 (Windows, Linux, Mac)
+*.exe
+*.dll
+*.so
+*.dylib
+*.out
+programmers
+
+# 오브젝트 파일 및 라이브러리 파일
+*.o
+*.a
+*.lib
+*.obj
+*.lo
+
+### Editor Backup/Temporary Files ###
+# 스왑 파일, 백업 파일 등
+*~
+#*#
+\#*
+.DS_Store # macOS Finder에서 생성되는 파일
+Thumbs.db # Windows에서 생성되는 파일
